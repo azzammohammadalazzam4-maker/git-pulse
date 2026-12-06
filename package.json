@@ -39,12 +39,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/your-username/git-pulse.git"
+    "url": "https://github.com/azzammohammadalazzam4-maker/git-pulse.git"
   },
   "bugs": {
-    "url": "https://github.com/your-username/git-pulse/issues"
+    "url": "https://github.com/azzammohammadalazzam4-maker/git-pulse/issues"
   },
-  "homepage": "https://github.com/your-username/git-pulse#readme",
+  "homepage": "https://github.com/azzammohammadalazzam4-maker/git-pulse#readme",
   "dependencies": {
     "@google/genai": "^3.7.0",
     "chalk": "^6.0.1",
