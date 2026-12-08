@@ -1,8 +1,6 @@
 MIT License
 
-Copyright (c) 2026 NEXUS CODE. All rights reserved.
-
-This project is developed by Muhammad Hossam Al-Azzam (محمد حسام العزام) as part of the NEXUS CODE team.
+Copyright (c) 2026 محمد حسام العزام (Muhammad Husam Al-Azzam)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -21,11 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-Project: git-pulse
-Repository: D:/git-pulse
-Responsible: NEXUS CODE
-Developer/Team: Muhammad Hossam Al-Azzam (محمد حسام العزام)
-Pulse tracking and analytics toolkit
-Open-source project under MIT license
