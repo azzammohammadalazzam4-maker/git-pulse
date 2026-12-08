@@ -63,7 +63,7 @@ npx git-pulse --limit 50
 
 ## 🎬 Demo
 
-> 📹 _Terminal demo GIF coming soon — see [`docs/demo.gif`](docs/) (placeholder)._
+> 📹 Demo GIF: not captured yet. When it exists it will go to `docs/demo.gif`.
 
 ```
   git-pulse   AI commit digest
@@ -295,6 +295,10 @@ Contributions are welcome! Open an issue or submit a pull request.
 ## 📄 License
 
 Released under the [MIT License](LICENSE).
+
+Built and maintained by **محمد حسام العزام (Muhammad Husam Al-Azzam)** — PSHE Studio.
+The package metadata still credits "git-pulse contributors" as the npm author;
+this line is the human author of record.
 
 ---
 
